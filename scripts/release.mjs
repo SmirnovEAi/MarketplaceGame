@@ -1,0 +1,17 @@
+import {execFileSync} from 'node:child_process';
+import {existsSync, mkdirSync, statSync, writeFileSync, renameSync} from 'node:fs';
+import {resolve, dirname, join, basename} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const site=resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const app=resolve(process.argv[2] || join(site,'../Unity/My project/Builds/macOS/Market.app'));
+const plist=join(app,'Contents/Info.plist');
+const binary=execFileSync('/usr/libexec/PlistBuddy',['-c','Print :CFBundleExecutable',plist],{encoding:'utf8'}).trim();
+if(!binary || basename(binary)!==binary || !existsSync(join(app,'Contents/MacOS',binary))) throw Error('В пакете отсутствует исполняемый файл игры.');
+const dir=join(site,'public/downloads');
+mkdirSync(dir,{recursive:true});
+const filename='MarketplaceGame-macOS.zip';
+const tmp=join(dir,filename+'.tmp');
+execFileSync('ditto',['-c','-k','--sequesterRsrc','--keepParent',app,tmp]);
+execFileSync('unzip',['-tq',tmp]);
+renameSync(tmp,join(dir,filename));
+writeFileSync(join(site,'src/release.json'), JSON.stringify({filename,mb:(statSync(join(dir,filename)).size/1048576).toFixed(1),native:true},null,2)+'\n');
