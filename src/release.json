@@ -1,5 +1,14 @@
 {
-  "filename": "MarketplaceGame-macOS.zip",
-  "mb": "47.5",
-  "native": true
+  "platforms": {
+    "windows": {
+      "filename": "MarketplaceGame-Windows.zip",
+      "mb": "39.6",
+      "architecture": "x86_64"
+    },
+    "macos": {
+      "filename": "MarketplaceGame-macOS.zip",
+      "mb": "47.6",
+      "architecture": "arm64"
+    }
+  }
 }
