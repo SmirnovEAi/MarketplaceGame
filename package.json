@@ -1,2 +1,2 @@
 {"name":"marketplace-game","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","preview":"vite preview --host 127.0.0.1","release":"node scripts/release.mjs", "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"gh-pages":"^6.3.0","vite":"^7.2.0"}}
+  "deploy": "node scripts/deploy.mjs"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"gh-pages":"^6.3.0","vite":"^7.2.0"}}
