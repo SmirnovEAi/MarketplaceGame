@@ -2,12 +2,12 @@
   "platforms": {
     "windows": {
       "filename": "MarketplaceGame-Windows.zip",
-      "mb": "39.6",
+      "mb": "325.4",
       "architecture": "x86_64"
     },
     "macos": {
       "filename": "MarketplaceGame-macOS.zip",
-      "mb": "47.6",
+      "mb": "324.7",
       "architecture": "arm64"
     }
   }
