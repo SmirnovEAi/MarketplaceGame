@@ -7,84 +7,78 @@ import {fileURLToPath} from 'node:url';
 const site=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const diploma=resolve(site,'..');
 const project=resolve(diploma,'Unity/My project');
-const server=resolve(diploma,'Server');
 const downloads=join(site,'public/downloads');
 const staging=mkdtempSync(join(tmpdir(),'marketplace-release-'));
-const compose=`name: marketplace-game
-services:
-  postgres:
-    container_name: marketplace-game-postgres
-    image: postgres:16.16
-    environment:
-      POSTGRES_DB: market
-      POSTGRES_USER: market
-      POSTGRES_PASSWORD: \${MARKET_DB_PASSWORD:?set MARKET_DB_PASSWORD in .env}
-    ports:
-      - "127.0.0.1:\${MARKET_DB_PORT:-55432}:5432"
-    volumes:
-      - market-data:/var/lib/postgresql/data
-      - ./Database/local.sql:/docker-entrypoint-initdb.d/20-game.sql:ro
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U market -d market"]
-      interval: 5s
-      timeout: 3s
-      retries: 20
-    restart: unless-stopped
-  api:
-    build: ./Server
-    depends_on:
-      postgres:
-        condition: service_healthy
-    environment:
-      PGHOST: postgres
-      PGDATABASE: market
-      PGUSER: market
-      PGPASSWORD: \${MARKET_DB_PASSWORD:?set MARKET_DB_PASSWORD in .env}
-      MARKET_BIND: 0.0.0.0
-      MARKET_PORT: 8765
-      MARKET_CORS_ORIGINS: \${MARKET_CORS_ORIGINS:-http://localhost:5173}
-    ports:
-      - "127.0.0.1:\${MARKET_API_PORT:-8765}:8765"
-    restart: unless-stopped
-volumes:
-  market-data:
-`;
-const windowsLauncher=String.raw`$ErrorActionPreference = 'Stop'
-$root = Split-Path -Parent $MyInvocation.MyCommand.Path
-Set-Location $root
-if (-not (Get-Command docker -ErrorAction SilentlyContinue)) { throw 'Установите Docker Desktop и запустите его перед запуском игры.' }
-docker info *> $null
-if ($LASTEXITCODE -ne 0) { throw 'Docker Desktop не запущен.' }
-if (-not (Test-Path (Join-Path $root '.env'))) {
-  $password = [guid]::NewGuid().ToString('N') + [guid]::NewGuid().ToString('N')
-  @("MARKET_DB_PASSWORD=$password",'MARKET_DB_PORT=55432','MARKET_API_PORT=8765','MARKET_CORS_ORIGINS=http://localhost:5173') | Set-Content -Encoding ascii (Join-Path $root '.env')
-}
-try {
-  docker compose up --build --detach --wait
-  if ($LASTEXITCODE -ne 0) { throw 'Не удалось запустить PostgreSQL и сервер.' }
-  $ready = $false
-  for ($i = 0; $i -lt 60; $i++) {
-    try { Invoke-RestMethod 'http://127.0.0.1:8765/v1/health' -TimeoutSec 2 | Out-Null; $ready = $true; break } catch { Start-Sleep -Seconds 2 }
-  }
-  if (-not $ready) { throw 'Сервер аналитики не ответил. Проверьте docker compose logs.' }
-  $env:MARKETGAME_PG_CONTAINER = 'marketplace-game-postgres'
-  & (Join-Path $root 'Game/MarketplaceGame.exe')
-  if ($LASTEXITCODE -ne 0) { throw 'Игра завершилась с ошибкой.' }
-} finally { docker compose down }
+const image='marketplace-game-services:1.0';
+const archive='marketplace-services.tar.gz';
+const windowsLauncher=String.raw`@echo off
+setlocal
+set "ROOT=%~dp0"
+set "IMAGE=marketplace-game-services:1.0"
+set "CONTAINER=marketplace-game-services"
+set "ARCHIVE=%ROOT%marketplace-services.tar.gz"
+set "GAME=%ROOT%Game\MarketplaceGame.exe"
+docker info >nul 2>&1
+if errorlevel 1 (
+  echo Docker Desktop is not running. Start it and run this file again.
+  pause
+  exit /b 1
+)
+docker image inspect %IMAGE% >nul 2>&1
+if errorlevel 1 (
+  if not exist "%ARCHIVE%" (
+    echo Docker image archive was not found: %ARCHIVE%
+    pause
+    exit /b 1
+  )
+  docker load --input "%ARCHIVE%"
+  if errorlevel 1 goto failed
+)
+for /f %%P in ('powershell -NoProfile -Command "[guid]::NewGuid().ToString()"') do set "DB_PASSWORD=%%P"
+docker container inspect %CONTAINER% >nul 2>&1
+if errorlevel 1 (
+  docker run --detach --name %CONTAINER% --restart unless-stopped -p 127.0.0.1:55432:5432 -p 127.0.0.1:8765:8765 -e POSTGRES_DB=market -e POSTGRES_USER=market -e POSTGRES_PASSWORD=%DB_PASSWORD% -e PGPASSWORD=%DB_PASSWORD% -e PGHOST=127.0.0.1 -e PGDATABASE=market -e PGUSER=market -e MARKET_BIND=0.0.0.0 -e MARKET_PORT=8765 -e MARKET_CORS_ORIGINS=http://localhost:5173 -v marketplace-game-data:/var/lib/postgresql/data %IMAGE%
+  if errorlevel 1 goto failed
+) else (
+  docker start %CONTAINER% >nul
+  if errorlevel 1 goto failed
+)
+set "READY="
+for /l %%I in (1,1,60) do (
+  powershell -NoProfile -Command "try { Invoke-RestMethod 'http://127.0.0.1:8765/v1/health' -TimeoutSec 2 | Out-Null; exit 0 } catch { exit 1 }" >nul 2>&1
+  if not errorlevel 1 set "READY=1"
+  if defined READY goto launch
+  timeout /t 2 /nobreak >nul
+)
+echo The analytics service did not become ready.
+docker logs --tail 40 %CONTAINER%
+pause
+exit /b 1
+:launch
+if not exist "%GAME%" (
+  echo Game executable was not found: %GAME%
+  pause
+  exit /b 1
+)
+start "Marketplace Game" /wait "%GAME%"
+exit /b %ERRORLEVEL%
+:failed
+echo The Docker image or container could not be started.
+pause
+exit /b 1
 `;
 const macLauncher=String.raw`#!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-if ! command -v docker >/dev/null 2>&1; then echo 'Установите Docker Desktop и запустите его перед запуском игры.'; read -r; exit 1; fi
-if ! docker info >/dev/null 2>&1; then echo 'Docker Desktop не запущен.'; read -r; exit 1; fi
-if [ ! -f .env ]; then printf 'MARKET_DB_PASSWORD=%s\nMARKET_DB_PORT=55432\nMARKET_API_PORT=8765\nMARKET_CORS_ORIGINS=http://localhost:5173\n' "$(openssl rand -hex 32)" > .env; chmod 600 .env; fi
-stop_services(){ docker compose down || true; }
-trap stop_services EXIT INT TERM
-docker compose up --build --detach --wait
+image='marketplace-game-services:1.0'
+container='marketplace-game-services'
+if ! command -v docker >/dev/null 2>&1 || ! docker info >/dev/null 2>&1; then echo 'Install and start Docker Desktop, then run this file again.'; read -r; exit 1; fi
+if ! docker image inspect "$image" >/dev/null 2>&1; then docker load --input marketplace-services.tar.gz; fi
+if docker container inspect "$container" >/dev/null 2>&1; then docker start "$container" >/dev/null; else password="$(openssl rand -hex 24)"; docker run --detach --name "$container" --restart unless-stopped -p 127.0.0.1:55432:5432 -p 127.0.0.1:8765:8765 -e POSTGRES_DB=market -e POSTGRES_USER=market -e POSTGRES_PASSWORD="$password" -e PGPASSWORD="$password" -e PGHOST=127.0.0.1 -e PGDATABASE=market -e PGUSER=market -e MARKET_BIND=0.0.0.0 -e MARKET_PORT=8765 -e MARKET_CORS_ORIGINS=http://localhost:5173 -v marketplace-game-data:/var/lib/postgresql/data "$image"; fi
 ready=0
 for _ in $(seq 1 60); do if curl --fail --silent http://127.0.0.1:8765/v1/health >/dev/null; then ready=1; break; fi; sleep 2; done
-if [ "$ready" -ne 1 ]; then echo 'Сервер аналитики не ответил; проверьте docker compose logs.'; exit 1; fi
-open -W "Game/Market.app"
+if [ "$ready" -ne 1 ]; then echo 'Analytics service did not become ready.'; docker logs --tail 40 "$container"; read -r; exit 1; fi
+open -W 'Game/Market.app'
 `;
 function copyTree(source,destination){
   if(!existsSync(source)) throw Error('Не найден каталог: '+source);
@@ -104,21 +98,17 @@ function packagePlatform(platform,buildPath){
     if(!buildPath.endsWith('.exe')) throw Error('Windows Player должен завершаться файлом .exe.');
     copyTree(dirname(buildPath),game);
   }
-  copyTree(server,join(root,'Server'));
-  mkdirSync(join(root,'Database'),{recursive:true});
-  cpSync(join(project,'Assets/StreamingAssets/Market/local.sql'),join(root,'Database/local.sql'));
+  const dockerPlatform=platform==='Windows'?'linux/amd64':'linux/arm64';
+  execFileSync('docker',['buildx','build','--platform',dockerPlatform,'--tag',image,'--file','PGSQL/Dockerfile','--load','.'],{cwd:diploma,stdio:'inherit'});
+  const imageTar=join(root,'marketplace-services.tar');
+  execFileSync('docker',['save','--output',imageTar,image],{stdio:'inherit'});
+  execFileSync('gzip',['-1',imageTar],{stdio:'inherit'});
   cpSync(join(site,'release/docs'),join(root,'Docs'),{recursive:true});
-  writeFileSync(join(root,'compose.yaml'),compose);
-  writeFileSync(join(root,'.env.example'),'MARKET_DB_PASSWORD=replace-this-local-password\nMARKET_DB_PORT=55432\nMARKET_API_PORT=8765\nMARKET_CORS_ORIGINS=http://localhost:5173\n');
   const gameName=platform==='Windows'?'MarketplaceGame.exe':'Market.app';
   const launcher=platform==='Windows'?'start-game.bat':'start-game.command';
-  const readme=`# Marketplace Game — ${platform}\n\n## Запуск\n\n1. Установите и запустите Docker Desktop с Docker Compose v2.\n2. Распакуйте архив полностью в папку, доступную для записи.\n3. Запустите ${launcher}. При первом старте Docker загрузит PostgreSQL и соберет API.\n4. Сценарий дождется ответа API и запустит игру ${gameName}. После закрытия игры контейнеры будут остановлены, база сохранится.\n\n## Состав комплекта\n\n- Game/ — готовая сборка игры для ${platform};\n- compose.yaml — конфигурация PostgreSQL и API;\n- Server/ — FastAPI, модели и исходные данные;\n- Database/local.sql — схема и каталог начальных товаров;\n- Docs/ — отдельные инструкции по Compose, PostgreSQL, серверу и сборке Unity.\n\nИгра использует API по адресу http://127.0.0.1:8765. Порты 55432 и 8765 привязаны к localhost. Если они заняты, остановите приложение, использующее эти порты, и повторите запуск.\n\nТом market-data сохраняется после обычного завершения. Команда docker compose down -v удаляет сохраненные данные.\n`;
+  const readme=`# Marketplace Game — ${platform}\n\n## Запуск\n\n1. Установите и запустите Docker Desktop.\n2. Распакуйте архив полностью в папку, доступную для записи.\n3. Запустите ${launcher}. При первом старте Docker импортирует единый образ PostgreSQL и API.\n4. Сценарий дождется ответа API и запустит игру ${gameName}. Контейнер и данные базы сохраняются между запусками.\n\n## Состав комплекта\n\n- Game/ — готовая сборка игры для ${platform};\n- marketplace-services.tar.gz — один Docker-образ с PostgreSQL, FastAPI, обработчиками машинного обучения и начальными данными;\n- Docker volume marketplace-game-data — постоянные данные базы PostgreSQL;\n- Docs/ — инструкции по Docker, базе, серверу и Unity.\n\nИгра использует API по адресу http://127.0.0.1:8765. Порты 55432 и 8765 привязаны только к localhost. Если порт занят, остановите программу, использующую его, и повторите запуск. Для остановки контейнера выполните docker stop marketplace-game-services; данные базы останутся в томе marketplace-game-data.\n`;
   writeFileSync(join(root,'README.md'),readme);
-  writeFileSync(join(root,'Server/README.md'),'# Server в комплекте игры\n\nИнструкция по API и Docker-сервису находится в ../Docs/README-Server.md. Сервер запускается из корня комплекта командой start-game; исходный код, Dockerfile, зависимости и обучающие данные находятся в этом каталоге.\n');
-  if(platform==='Windows'){
-    writeFileSync(join(root,launcher),windowsLauncher);
-    writeFileSync(join(root,'start-game.bat'),'@echo off\r\npowershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0start-game.ps1"\r\nif errorlevel 1 pause\r\n');
-  }
+  if(platform==='Windows') writeFileSync(join(root,launcher),windowsLauncher);
   else writeFileSync(join(root,launcher),macLauncher,{mode:0o755});
   mkdirSync(downloads,{recursive:true});
   const filename='MarketplaceGame-'+platform+'.zip';
