@@ -1,0 +1,8 @@
+**
+!market/
+!market/*.py
+!data/
+!data/*.csv
+!requirements.txt
+!run.py
+!Dockerfile

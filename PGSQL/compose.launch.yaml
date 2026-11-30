@@ -1,0 +1,37 @@
+services:
+  postgres:
+    container_name: marketplace-game-postgres
+    image: postgres:16.16
+    environment:
+      POSTGRES_DB: market
+      POSTGRES_USER: market
+      POSTGRES_PASSWORD: ${MARKET_DB_PASSWORD:?set MARKET_DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:${MARKET_DB_PORT:-55432}:5432"
+    volumes:
+      - market-data:/var/lib/postgresql/data
+      - ../Unity/My project/Assets/StreamingAssets/Market/local.sql:/docker-entrypoint-initdb.d/20-game.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U market -d market"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  api:
+    build: ../Server
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGDATABASE: market
+      PGUSER: market
+      PGPASSWORD: ${MARKET_DB_PASSWORD:?set MARKET_DB_PASSWORD in .env}
+      MARKET_BIND: 0.0.0.0
+      MARKET_PORT: 8765
+      MARKET_CORS_ORIGINS: ${MARKET_CORS_ORIGINS:-http://localhost:5173}
+    ports:
+      - "127.0.0.1:${MARKET_API_PORT:-8765}:8765"
+    restart: unless-stopped
+volumes:
+  market-data:

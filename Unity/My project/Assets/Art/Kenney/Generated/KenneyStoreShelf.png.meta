@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: bb9cd4e226d1148b99181956dcc97935
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2920325457841243357
+    second: KenneyStoreShelf_0
+  - first:
+      213: 1591612637649856913
+    second: KenneyStoreShelf_1
+  - first:
+      213: -8227411215199858893
+    second: KenneyStoreShelf_2
+  - first:
+      213: -7493133156138834718
+    second: KenneyStoreShelf_3
+  - first:
+      213: -6142852968179660077
+    second: KenneyStoreShelf_4
+  - first:
+      213: -905766908326115906
+    second: KenneyStoreShelf_5
+  - first:
+      213: 5363600839856967472
+    second: KenneyStoreShelf_6
+  - first:
+      213: -4119842435645785162
+    second: KenneyStoreShelf_7
+  - first:
+      213: -926775133544326104
+    second: KenneyStoreShelf_8
+  - first:
+      213: -3788141884779876373
+    second: KenneyStoreShelf_9
+  - first:
+      213: -7795452638335918655
+    second: KenneyStoreShelf_10
+  - first:
+      213: -1489172588920175032
+    second: KenneyStoreShelf_11
+  - first:
+      213: -5088406377355114623
+    second: KenneyStoreShelf_12
+  - first:
+      213: -3625717893631735750
+    second: KenneyStoreShelf_13
+  - first:
+      213: 1825967620158626383
+    second: KenneyStoreShelf_14
+  - first:
+      213: -4757659846594281126
+    second: KenneyStoreShelf_15
+  - first:
+      213: 4728632467943881800
+    second: KenneyStoreShelf_16
+  - first:
+      213: 2923912680473286
+    second: KenneyStoreShelf_17
+  - first:
+      213: -3921490354377021681
+    second: KenneyStoreShelf_18
+  - first:
+      213: 5475634555852249725
+    second: KenneyStoreShelf_19
+  - first:
+      213: -2861577402794364310
+    second: KenneyStoreShelf_20
+  - first:
+      213: -1728084024868106505
+    second: KenneyStoreShelf_21
+  - first:
+      213: -3045399856074065772
+    second: KenneyStoreShelf_22
+  - first:
+      213: -8653091854480138650
+    second: KenneyStoreShelf_23
+  - first:
+      213: -1931869886515998402
+    second: KenneyStoreShelf_24
+  - first:
+      213: -8491360016196736927
+    second: KenneyStoreShelf_25
+  - first:
+      213: -6975090117784072434
+    second: KenneyStoreShelf_26
+  - first:
+      213: 3763475438451662636
+    second: KenneyStoreShelf_27
+  - first:
+      213: 2194901657581964354
+    second: KenneyStoreShelf_28
+  - first:
+      213: -1203841306299876642
+    second: KenneyStoreShelf_29
+  - first:
+      213: 2191289562574691917
+    second: KenneyStoreShelf_30
+  - first:
+      213: -2064461209975798599
+    second: KenneyStoreShelf_31
+  - first:
+      213: -4036309318365716606
+    second: KenneyStoreShelf_32
+  - first:
+      213: 7756700526828683130
+    second: KenneyStoreShelf_33
+  - first:
+      213: -6084581068882933554
+    second: KenneyStoreShelf_34
+  - first:
+      213: 7136985882700137611
+    second: KenneyStoreShelf_35
+  - first:
+      213: -6756349784847738963
+    second: KenneyStoreShelf_36
+  - first:
+      213: -5973479790442258179
+    second: KenneyStoreShelf_37
+  - first:
+      213: -5048956630669303420
+    second: KenneyStoreShelf_38
+  - first:
+      213: 6477135047954970711
+    second: KenneyStoreShelf_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KenneyStoreShelf_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 67
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd448270884178820800000000000000
+      internalID: 2920325457841243357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 50
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199642fd24b861610800000000000000
+      internalID: 1591612637649856913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f82f8271d52dd80800000000000000
+      internalID: -8227411215199858893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_3
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4a4a5481b030890800000000000000
+      internalID: -7493133156138834718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_4
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da823c85c330caa0800000000000000
+      internalID: -6142852968179660077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb50bebbbc11e63f0800000000000000
+      internalID: -905766908326115906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f49a8db865f6a40800000000000000
+      internalID: 5363600839856967472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_7
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbb0c4f12163d6c0800000000000000
+      internalID: -4119842435645785162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_8
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cdc622dee6323f0800000000000000
+      internalID: -926775133544326104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befaae6b601dd6bc0800000000000000
+      internalID: -3788141884779876373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_10
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd1b94a02df0d390800000000000000
+      internalID: -7795452638335918655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_11
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8460a2c9b65655be0800000000000000
+      internalID: -1489172588920175032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_12
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1878aecfb595269b0800000000000000
+      internalID: -5088406377355114623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a388d4e19ccdeadc0800000000000000
+      internalID: -3625717893631735750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_14
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 67
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a9bea40e3275910800000000000000
+      internalID: 1825967620158626383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_15
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 50
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51cb91a39569fdb0800000000000000
+      internalID: -4757659846594281126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c7c2d1d2a7f9140800000000000000
+      internalID: 4728632467943881800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c28ca878436a0000800000000000000
+      internalID: 2923912680473286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_18
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07ac35bc411499c0800000000000000
+      internalID: -3921490354377021681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a5d6d0e9c5dfb40800000000000000
+      internalID: 5475634555852249725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_20
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6238217382a948d0800000000000000
+      internalID: -2861577402794364310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe85b33cbc9408e0800000000000000
+      internalID: -1728084024868106505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_22
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498fda357f09cb5d0800000000000000
+      internalID: -3045399856074065772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 36
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e92ecedca0ae780800000000000000
+      internalID: -8653091854480138650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3190fdd29e9035e0800000000000000
+      internalID: -1931869886515998402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16863aeed01a82a80800000000000000
+      internalID: -8491360016196736927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f84255e70833f90800000000000000
+      internalID: -6975090117784072434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_27
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f91d5b8fc8a3430800000000000000
+      internalID: 3763475438451662636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_28
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cc611bd6bd57e10800000000000000
+      internalID: 2194901657581964354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edabd0cc5b81b4fe0800000000000000
+      internalID: -1203841306299876642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_30
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e19494f36096e10800000000000000
+      internalID: 2191289562574691917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_31
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 19
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4c1dea77f8953e0800000000000000
+      internalID: -2064461209975798599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f563b6f062cf7c0800000000000000
+      internalID: -4036309318365716606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f75ba480655ab60800000000000000
+      internalID: 7756700526828683130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_34
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec88a2e51c93f8ba0800000000000000
+      internalID: -6084581068882933554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_35
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84c151d8daab0360800000000000000
+      internalID: 7136985882700137611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_36
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da71dd7daaf9c32a0800000000000000
+      internalID: -6756349784847738963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_37
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0e6b987cfe91da0800000000000000
+      internalID: -5973479790442258179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_38
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4816a96e1b08ee9b0800000000000000
+      internalID: -5048956630669303420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KenneyStoreShelf_39
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758b69f320863e950800000000000000
+      internalID: 6477135047954970711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KenneyStoreShelf_0: 2920325457841243357
+      KenneyStoreShelf_1: 1591612637649856913
+      KenneyStoreShelf_10: -7795452638335918655
+      KenneyStoreShelf_11: -1489172588920175032
+      KenneyStoreShelf_12: -5088406377355114623
+      KenneyStoreShelf_13: -3625717893631735750
+      KenneyStoreShelf_14: 1825967620158626383
+      KenneyStoreShelf_15: -4757659846594281126
+      KenneyStoreShelf_16: 4728632467943881800
+      KenneyStoreShelf_17: 2923912680473286
+      KenneyStoreShelf_18: -3921490354377021681
+      KenneyStoreShelf_19: 5475634555852249725
+      KenneyStoreShelf_2: -8227411215199858893
+      KenneyStoreShelf_20: -2861577402794364310
+      KenneyStoreShelf_21: -1728084024868106505
+      KenneyStoreShelf_22: -3045399856074065772
+      KenneyStoreShelf_23: -8653091854480138650
+      KenneyStoreShelf_24: -1931869886515998402
+      KenneyStoreShelf_25: -8491360016196736927
+      KenneyStoreShelf_26: -6975090117784072434
+      KenneyStoreShelf_27: 3763475438451662636
+      KenneyStoreShelf_28: 2194901657581964354
+      KenneyStoreShelf_29: -1203841306299876642
+      KenneyStoreShelf_3: -7493133156138834718
+      KenneyStoreShelf_30: 2191289562574691917
+      KenneyStoreShelf_31: -2064461209975798599
+      KenneyStoreShelf_32: -4036309318365716606
+      KenneyStoreShelf_33: 7756700526828683130
+      KenneyStoreShelf_34: -6084581068882933554
+      KenneyStoreShelf_35: 7136985882700137611
+      KenneyStoreShelf_36: -6756349784847738963
+      KenneyStoreShelf_37: -5973479790442258179
+      KenneyStoreShelf_38: -5048956630669303420
+      KenneyStoreShelf_39: 6477135047954970711
+      KenneyStoreShelf_4: -6142852968179660077
+      KenneyStoreShelf_5: -905766908326115906
+      KenneyStoreShelf_6: 5363600839856967472
+      KenneyStoreShelf_7: -4119842435645785162
+      KenneyStoreShelf_8: -926775133544326104
+      KenneyStoreShelf_9: -3788141884779876373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

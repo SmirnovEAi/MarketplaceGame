@@ -1,3 +1,24 @@
 node_modules/
 dist/
 .DS_Store
+
+# Локальные настройки и результаты сборки
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+public/downloads/
+/Unity/My project/Library/
+/Unity/My project/Temp/
+/Unity/My project/Logs/
+/Unity/My project/UserSettings/
+/Unity/My project/Builds/
+/Unity/My project/*.csproj
+/Unity/My project/*.slnx
+/Unity/My project/*.sln
+/Unity/My project/.vscode/
+bin/
+obj/

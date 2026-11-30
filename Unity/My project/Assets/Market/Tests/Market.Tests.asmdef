@@ -1,0 +1,1 @@
+{"name":"Market.Tests","references":["Market.Runtime"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

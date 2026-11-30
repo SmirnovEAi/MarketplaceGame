@@ -5,7 +5,7 @@ import {resolve, dirname, join, basename} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const site=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const diploma=resolve(site,'..');
+const diploma=existsSync(join(site,'PGSQL/Dockerfile')) ? site : resolve(site,'..');
 const project=resolve(diploma,'Unity/My project');
 const downloads=join(site,'public/downloads');
 const staging=mkdtempSync(join(tmpdir(),'marketplace-release-'));

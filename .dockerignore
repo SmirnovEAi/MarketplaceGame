@@ -1,0 +1,16 @@
+**
+!Server/
+!Server/requirements.txt
+!Server/run.py
+!Server/market/
+!Server/market/*.py
+!Server/data/
+!Server/data/*.csv
+!Unity/
+!Unity/My project/
+!Unity/My project/Assets/
+!Unity/My project/Assets/StreamingAssets/
+!Unity/My project/Assets/StreamingAssets/Market/
+!Unity/My project/Assets/StreamingAssets/Market/local.sql
+!PGSQL/
+!PGSQL/marketplace-entrypoint.sh
